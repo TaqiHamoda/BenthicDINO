@@ -81,9 +81,9 @@ class Trainer:
 
         self.w_dino = 1.0
         self.w_ibot = 1.0
-        self.w_gram = 0.3
+        self.w_gram = 0.5
         self.w_koleo = 0.1
-        self.w_hsic = 0.0
+        self.w_hsic = 0.3
 
         # --- Masking, Data & Sampler ---
         self.mask_generator = MaskingGenerator(input_size=self.global_crops_size, stride_size=self.stride_size, mask_ratio=0.5)

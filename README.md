@@ -38,7 +38,7 @@ BenthicDINO/
     ├── knn_vis.ipynb         # kNN visualization (faiss)
     ├── pca_vis.ipynb         # PCA visualization
     ├── svd_features.ipynb    # SVD feature analysis
-    ├── sas_test.ipynb       # Synthetic aperture sonar tests
+    ├── sas_test.ipynb        # Synthetic aperture sonar tests
     └── graphs.ipynb          # Training curves
 ```
 
