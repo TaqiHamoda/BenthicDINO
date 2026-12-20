@@ -19,7 +19,7 @@ def show_images(images: List[Tuple[np.ndarray, str]], num_images: int = 5, norma
     for i, (image, title) in enumerate(images):
         img = transform(image).squeeze() if normalize else image
         axes[i].imshow(img, cmap=cmap)
-        axes[i].set_title(title)
+        if title: axes[i].set_title(title)
         axes[i].axis('off')
     plt.show()
 
